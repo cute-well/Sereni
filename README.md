@@ -143,10 +143,6 @@ docker-compose up --build
 
 Access at: `http://localhost/sereni-chatbot`
 
-## License
-
-MIT License
-
 ---
 
 **Remember**: If you or someone you know is struggling, please reach out to a mental health professional or crisis helpline. You are not alone.
